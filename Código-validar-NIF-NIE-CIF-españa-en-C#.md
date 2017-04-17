@@ -1,4 +1,5 @@
-  public static Boolean valida_NIFCIFNIE(string data)
+  
+public static Boolean valida_NIFCIFNIE(string data)
         {
             if (String.IsNullOrEmpty(data) || data.Length < 8)
                 return false;
